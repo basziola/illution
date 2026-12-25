@@ -1,0 +1,10 @@
+.scanband{background:#0a0a0c;color:#fff;border-radius:var(--r);padding:clamp(26px,3vw,48px);display:grid;grid-template-columns:1fr auto;gap:clamp(26px,4vw,64px);align-items:stretch}
+.scanband canvas{display:block;height:clamp(380px,42vw,680px);aspect-ratio:.86;border-radius:calc(var(--r)*.7)}
+.scanwords{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:30px}
+.scanwords h2{font-size:clamp(50px,8.7vw,150px);line-height:.88;letter-spacing:-.055em;font-weight:850;white-space:nowrap}
+.scanwords .btn{background:#fff;color:#0a0a0c;flex:none}
+.promo p{text-wrap:balance}
+.promo canvas{right:0;width:62%;filter:drop-shadow(0 14px 16px #00000030)}
+.promo.still:hover canvas{transform:none}
+@media(max-width:760px){.home .sec:has(.scanband){padding-inline:10px}.scanband{grid-template-columns:1fr;padding:12px 12px 22px;border-radius:28px;gap:24px}.scanband canvas{order:-1;width:100%;height:auto;border-radius:18px}.scanwords{align-items:stretch;gap:22px;padding-inline:8px}.scanwords h2{font-size:14vw}
+.promo canvas{width:62%;right:0}.promo div{width:40%}.card .sw,.card .cost{display:none}.card .meta{margin-top:12px}}

@@ -1,0 +1,31 @@
+/* Home page slider */
+.unseen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.home header{box-shadow:0 4px 24px #0000000f}
+.slider{position:relative;height:clamp(600px,calc(100svh - 36px),940px);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}.slider.grab{cursor:grabbing}
+.slide{position:absolute;inset:0;background:var(--g);color:var(--i);overflow:hidden}
+.left{position:absolute;z-index:2;left:var(--edge);top:50%;translate:0 -50%;width:min(34vw,560px);display:flex;flex-direction:column;align-items:flex-start}
+.left h2{font-size:clamp(40px,5.1vw,92px);line-height:.94;letter-spacing:-.045em}
+.left p{font-size:clamp(23px,2.1vw,36px);font-weight:650;margin:20px 0 30px;line-height:1}
+.left .btn{background:var(--i);color:#fff}
+.right{position:absolute;right:0;top:0;bottom:0;width:min(66vw,980px)}
+.artbox{position:absolute;height:var(--h);left:var(--x);top:var(--y);display:block}.artbox canvas{max-width:none;position:absolute;left:0;bottom:0}.pin{left:auto;right:0}.pin canvas{left:auto;right:0}
+.scene canvas{--m:linear-gradient(90deg,#0000,#0000001a 6%,#00000080 15%,#000000e0 24%,#000 31%);-webkit-mask:var(--m);mask:var(--m)}.soft canvas{--m:linear-gradient(90deg,#0000,#000 16%);-webkit-mask:var(--m);mask:var(--m)}
+.shirt3{position:absolute;right:4%;top:55%;width:66%;aspect-ratio:1;margin-top:-33%;filter:drop-shadow(0 22px 26px #0000004a)}
+.ctrl{position:absolute;z-index:3;left:calc(var(--edge) - 12px);bottom:26px;display:flex;align-items:center;gap:8px;color:var(--i);transition:color .5s;cursor:default}
+.ctrl>button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;transition:background .2s}.ctrl>button:hover{background:#0000001a}.ctrl svg{width:24px}
+.ticks{display:flex;gap:8px}.ticks button{width:44px;height:44px;display:grid;align-items:center;position:relative}.ticks button::before{content:"";position:absolute;inset:20px 0;border-radius:4px;background:currentColor;opacity:.25}.ticks i{display:block;height:4px;border-radius:4px;background:currentColor;transform:scaleX(0);transform-origin:left}
+/* phones and tablets: one centred column, no price */
+@media(max-width:1000px){
+.slider{height:clamp(600px,calc(100svh - 16px),1040px)}
+.right{left:0;right:0;width:auto;bottom:clamp(176px,23svh,226px)}
+.artbox,.pin{inset:0;height:auto;clip-path:inset(0)}
+.scene canvas{--m:linear-gradient(#000 calc(100% - 90px),#000)}
+/* the veil: the slide colour over the art, light at the top, solid by the bottom, so the tee leads */
+.right::after{content:"";position:absolute;inset:0 0 -1px;background:var(--g);--v:linear-gradient(#00000024,#00000066 30%,#000000c4 58%,#000 88%);-webkit-mask:var(--v);mask:var(--v);pointer-events:none}
+.soft canvas{--m:linear-gradient(90deg,#0000,#000 12% 88%,#0000)}
+.shirt3{z-index:1;max-width:none;right:auto;left:50%;top:auto;bottom:2%;margin:0;--w:min(112vw,49svh,600px);width:var(--w);margin-left:calc(var(--w)/-2)}
+.left{left:18px;right:18px;width:auto;top:auto;bottom:64px;translate:none;align-items:center;text-align:center}
+.left h2{font-size:clamp(28px,8.1vw,62px);line-height:1;white-space:nowrap}.left p{display:none}.left .btn{margin-top:18px;width:min(100%,400px)}
+.ctrl{left:18px;right:18px;bottom:8px;justify-content:center;gap:2px}.ctrl>[data-go]{display:none}.ticks button{width:44px}
+}
+@media(max-height:740px) and (max-width:1000px){.right{bottom:196px}.shirt3{--w:min(108vw,51svh)}}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Scan · ILLUTION</title>
+<link rel="icon" href="assets/illution-badge.svg">
+<link rel="stylesheet" href="scan.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/renderers/CSS3DRenderer.js":"./vendor/CSS3DRenderer.js"}}</script>
+<script type="module" src="scan.js"></script>
+</head>
+<body data-state="ready">
+<div id="view"></div>
+<a class="home" href="index.html" aria-label="ILLUTION home"><img src="assets/illution-wordmark.svg" alt="ILLUTION"></a>
+<div class="aim" aria-hidden="true"></div>
+<div class="panel">
+  <p id="msg" role="status">Point your phone at the mark on the shirt.</p>
+  <button id="go">Start the camera</button>
+</div>
+</body>
+</html>

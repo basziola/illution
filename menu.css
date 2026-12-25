@@ -1,0 +1,17 @@
+/* The hamburger menu, once the page is too narrow for a row of links */
+#menubtn,#menubag{display:none}
+@media(max-width:1000px){
+header{display:flex;justify-content:space-between;height:62px;padding:0 var(--edge)}
+.home header{top:10px;left:10px;right:10px;height:54px;padding:0 5px 0 20px}
+.logo img{height:12.5px}
+#bagbtn{display:none}
+#menubtn{position:relative;display:grid;place-content:center;gap:7px;width:48px;height:48px;border-radius:50%;margin-right:-8px}.home #menubtn{margin-right:0}
+#menubtn i{display:block;width:23px;height:2.5px;border-radius:3px;background:var(--ink);transition:transform .25s}
+.open #menubtn i:first-child{transform:translateY(5px) rotate(45deg)}.open #menubtn i:last-child{transform:translateY(-5px) rotate(-45deg)}
+#menubtn.has::after{content:"";position:absolute;right:6px;top:7px;width:10px;height:10px;border-radius:50%;background:#e5322b;box-shadow:0 0 0 2px #fff}
+header nav{position:absolute;left:10px;right:10px;top:calc(100% + 8px);display:grid;gap:0;background:#0a0a0c;color:#fff;border-radius:28px;padding:14px 24px 18px;box-shadow:0 18px 50px #00000026;visibility:hidden;opacity:0;transform:translateY(-10px);transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1),visibility .2s}
+.home header nav{left:0;right:0}
+.open nav{visibility:visible;opacity:1;transform:none}
+header nav a,#menubag{display:flex;align-items:center;justify-content:space-between;padding:13px 0;font-size:28px;font-weight:800;font-stretch:125%;letter-spacing:-.035em;line-height:1.1;border-bottom:1px solid #ffffff24;text-align:left}
+#menubag{border:0}.count{min-width:34px;padding:5px 10px;border-radius:30px;background:#fff;color:#0a0a0c;font-size:16px;letter-spacing:0;font-stretch:100%;text-align:center}
+}
